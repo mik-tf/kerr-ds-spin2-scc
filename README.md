@@ -1,6 +1,8 @@
 # Spin-2 gravitational Teukolsky mode stability for fourteen branches and linearized strong cosmic censorship on Kerr-de Sitter black holes
 
-Version 1.0, 2026-12-24.
+Version 1.0.1, 2026-12-25.
+
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25620868.svg)](https://doi.org/10.5281/zenodo.25620868)
 
 Author: Michaël Perreault (ORCID 0009-0003-0017-7658).
 

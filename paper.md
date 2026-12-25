@@ -2,7 +2,7 @@
 title: 'Spin-2 gravitational Teukolsky mode stability for fourteen branches and linearized strong cosmic censorship on Kerr-de Sitter black holes'
 description: "A computer-assisted proof of spin s = -2 Teukolsky mode stability on narrow 2D boxes around (a/M, Lambda M^2) = (1/2, 3/50) for fourteen branches, with certified 1D and 2D families of m = 2 quasinormal modes having beta_grav < 1/2 and W_CH != 0, and generic smooth-data H^1_loc blow-up across the Cauchy horizon for linearized vacuum Einstein perturbations."
 author: "Michaël Perreault"
-date: "2026-12-24"
+date: "2026-12-25"
 format: "article"
 mainfont: "Latin Modern Roman"
 mainfontoptions: "SmallCapsFont=Latin Modern Roman Caps"
@@ -33,7 +33,7 @@ Michaël Perreault, ORCID 0009-0003-0017-7658, Independent researcher.
 
 **Keywords.** Kerr-de Sitter black hole, gravitational perturbations, Teukolsky equation, mode stability, strong cosmic censorship, quasinormal modes, Cauchy horizon, interval arithmetic.
 
-*Version 1.0, 2026-12-24. CC BY 4.0; the accompanying code is MIT-licensed.*
+*Version 1.0.1, 2026-12-25. DOI: [10.5281/zenodo.25620868](https://doi.org/10.5281/zenodo.25620868). CC BY 4.0; the accompanying code is MIT-licensed.*
 
 # Introduction {#sec.intro}
 
@@ -636,7 +636,7 @@ The scope of each theorem is bounded explicitly. Theorem \ref{thm:modes} certifi
 
 # Code and data {#sec.code .unnumbered}
 
-The code and data are archived at https://github.com/mik-tf/kerr-ds-spin2-scc; the archived DOI is added in version 1.0.1.
+The code and data are archived at https://github.com/mik-tf/kerr-ds-spin2-scc (DOI: 10.5281/zenodo.25620868).
 
 The archive contains:
 

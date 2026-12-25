@@ -2,7 +2,7 @@
 title: 'Gravitational ripples at the inner horizon of spinning black holes'
 description: "An introduction, almost without equations, to a computer-assisted proof that linearized gravitational waves become infinitely steep at the inner horizon of spinning black holes in an expanding universe, and that fourteen gravitational mode branches have no unstable growing tones on tiny parameter boxes."
 author: "Michaël Perreault"
-date: "2026-12-24"
+date: "2026-12-25"
 format: "article"
 toc: false
 mainfont: "Latin Modern Roman"
@@ -23,7 +23,7 @@ header-includes:
 
 **Keywords.** Kerr-de Sitter black hole; gravitational waves; Cauchy horizon; strong cosmic censorship; computer-assisted proof; introductory text.
 
-*Version 1.0, 2026-12-24. This text is licensed under CC BY 4.0.*
+*Version 1.0.1, 2026-12-25. DOI: [10.5281/zenodo.25620868](https://doi.org/10.5281/zenodo.25620868). This text is licensed under CC BY 4.0.*
 
 # Three horizons and a race against determinism {#sec.horizons .unnumbered}
 
