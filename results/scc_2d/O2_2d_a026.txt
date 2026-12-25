@@ -1,0 +1,3 @@
+KdS 2D gravitational Teukolsky s=-2, m=2: x0=2.1796875 dx=0.00390625 h0=0.02000427246 dh=6.10352e-05 gam=15.8
+CERTIFIED 2D OPEN RECTANGLE (a/M, Lambda M^2) in [0.2444457008, 0.2693745076] x [0.05982971214, 0.06019592263]:
+  0.003887468839 < beta_grav(a, Lambda) < 0.004853076065 (< 0.5), |W_CH(a, Lambda)| > 1.139068669, c=0.335, tau=8.42e-09

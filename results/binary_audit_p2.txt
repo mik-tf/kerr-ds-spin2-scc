@@ -1,0 +1,57 @@
+=== Pass-2 Binary Audit (ldd + objdump -d) ===
+kds_p2_O2: bad_mnemonics=0 ldmxcsr=1 stmxcsr=2 ldd=[linux-vdso.so.1 libc.so.6 /lib64/ld-linux-x86-64.so.2 ]
+kds_p2_O0: bad_mnemonics=0 ldmxcsr=1 stmxcsr=2 ldd=[linux-vdso.so.1 libc.so.6 /lib64/ld-linux-x86-64.so.2 ]
+scc_p2_O2: bad_mnemonics=0 ldmxcsr=1 stmxcsr=2 ldd=[linux-vdso.so.1 libc.so.6 /lib64/ld-linux-x86-64.so.2 ]
+scc_p2_O0: bad_mnemonics=0 ldmxcsr=1 stmxcsr=2 ldd=[linux-vdso.so.1 libc.so.6 /lib64/ld-linux-x86-64.so.2 ]
+scc2d_O2: bad_mnemonics=0 ldmxcsr=1 stmxcsr=2 ldd=[linux-vdso.so.1 libc.so.6 /lib64/ld-linux-x86-64.so.2 ]
+scc2d_O0: bad_mnemonics=0 ldmxcsr=1 stmxcsr=2 ldd=[linux-vdso.so.1 libc.so.6 /lib64/ld-linux-x86-64.so.2 ]
+
+=== Pass-2 47/47 Byte-Identical -O0 == -O2 Parity Verification ===
+OK MS: box2d_m1_l2
+OK MS: box2d_m1_l3
+OK MS: box2d_m2_l2
+OK MS: box2d_m2_l3
+OK MS: box2d_m3_l3
+OK MS: box2d_m4_l4
+OK MS: box2d_m5_l5
+OK MS: sab_m1
+OK MS: sab_m2
+OK MS: ctl_m1
+OK MS: ctl_m2
+OK MS: pole_m1
+OK MS: pole_m2
+OK MS: lamtest_m2
+OK MS: lamtest_m5
+OK MS: diag_m2
+OK SCC: s00
+OK SCC: s01
+OK SCC: s02
+OK SCC: s03
+OK SCC: s04
+OK SCC: s05
+OK SCC: s06
+OK SCC: s07
+OK SCC: s08
+OK SCC: s09
+OK SCC: s10
+OK SCC: s11
+OK SCC: s12
+OK SCC: s13a
+OK SCC: s13b
+OK SCC: s14
+OK SCC: s15a
+OK SCC: s15b
+OK SCC: s16a
+OK SCC: s16b
+OK SCC: sab_bmax
+OK SCC: sab_rf
+OK SCC: sab_seed
+OK SCC: sab_m3
+OK SCC: sab_m1
+OK SCC: sab_subext
+OK 2D: 2d_a026
+OK 2D: 2d_a050
+OK 2D: sab2d_bmax
+OK 2D: sab2d_rf
+OK 2D: sab2d_m3
+FINAL_EXIT=0

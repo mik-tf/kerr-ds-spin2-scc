@@ -1,0 +1,2 @@
+KdS gravitational Teukolsky s=-2, Lambda M^2 = 3/50, m = 3, start x = r_+ = 2.06640625, a in [0.4986772614, 0.4986772651]
+STOP at x=2.06640625 (newton)

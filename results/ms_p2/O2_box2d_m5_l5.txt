@@ -1,0 +1,11 @@
+KdS Teukolsky s=-2, M=1, Lambda in [0.05999999998, 0.06000000002], a in [0.4999999999, 0.5000000001], m=5
+r_- in [0.1339191115, 0.13391911212304661]
+r_+ in [2.065546848, 2.0655468558123138]
+r_c in [5.711902502, 5.7119025254405447]
+kappa_+ in [0.1548147115, 0.154814712308], kappa_c in [0.08386385968, 0.0838638604521], Omega_+ in [0.1107055884, 0.110705588884], Omega_c in [0.01520874123, 0.0152087413021]
+radial schedule: Frobenius r_+ -> 2.958496094, 1 steps, match at r = 3.265380859, 3 steps, Frobenius 4.984619141 <- r_c; N = 60, angular N = 72
+Casals-Teixeira da Costa radius |m| * 2a/(L^2 Xi - (r_- + r_c)^2) in [0.311015494, 0.311015496567]; rectangle [-0.3125, 0.3125] x [0, 0.3125]
+lambda branch: unique zero of A(w,.) in the square |Re - (26.2861)|, |Im - (-0.103516)| <= 2 for all w in the rectangle: CERTIFIED (1024 boxes, 124926 A-evaluations)
+contour: 2116 certified pieces, 200014 A-evaluations, 4136 F-evaluations
+RESULT m=5: winding number W = 0, i.e. exactly 0 zero(s) of F(w, lam(w)) in the closed rectangle
+TOTAL m=5: 324955 A-evaluations, 4136 F-evaluations, 1024 lambda boxes, 2116 contour pieces

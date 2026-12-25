@@ -1,0 +1,31 @@
+{
+  "title": "Spin-2 gravitational Teukolsky mode stability for fourteen branches and linearized strong cosmic censorship on Kerr-de Sitter black holes",
+  "version": "1.0",
+  "upload_type": "publication",
+  "publication_type": "preprint",
+  "related_identifiers": [
+    {
+      "identifier": "https://github.com/mik-tf/kerr-ds-spin2-scc",
+      "relation": "isSupplementedBy",
+      "scheme": "url"
+    }
+  ],
+  "description": "Computer-assisted proof of spin s = -2 gravitational Teukolsky mode stability on narrow 2D open parameter boxes around (a/M, Lambda M^2) = (1/2, 3/50) for fourteen harmonic branches, together with certified continuous 1D and 2D families of m = 2 gravitational quasinormal modes having beta_grav < 1/2 and nonvanishing Cauchy-horizon connection coefficient, and a complete proof of generic smooth-data H^1_loc blow-up across the right Cauchy horizon for linearized vacuum Einstein perturbations.",
+  "creators": [
+    {
+      "name": "Perreault, Michaël",
+      "orcid": "0009-0003-0017-7658",
+      "affiliation": "Independent researcher"
+    }
+  ],
+  "license": "cc-by-4.0",
+  "keywords": [
+    "Kerr-de Sitter black hole",
+    "gravitational perturbations",
+    "Teukolsky equation",
+    "strong cosmic censorship",
+    "quasinormal modes",
+    "interval arithmetic"
+  ],
+  "language": "eng"
+}

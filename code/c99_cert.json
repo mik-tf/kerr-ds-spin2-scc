@@ -1,0 +1,21 @@
+{
+  "programs": [
+    "kds_spin2_cert.c",
+    "kds_spin2_scc_cert.c",
+    "kds_spin2_scc_2d.c"
+  ],
+  "compiler": "gcc 13.3.0",
+  "flags": "-std=c99 -fno-fast-math -ffp-contract=off -frounding-math -mno-fma -fno-builtin",
+  "FMA": 0,
+  "hwsqrt": 0,
+  "x87": 0,
+  "libm": 0,
+  "compare": "-O0 == -O2",
+  "paired_jobs": 47,
+  "mode_stability_boxes": 7,
+  "scc_1d_segments": 20,
+  "scc_1d_patches": 80,
+  "scc_1d_joins": 19,
+  "scc_2d_rectangles": 2,
+  "sabotage_controls": 17
+}

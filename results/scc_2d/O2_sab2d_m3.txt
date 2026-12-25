@@ -1,0 +1,2 @@
+KdS 2D gravitational Teukolsky s=-2, m=3: x0=2.1796875 dx=0.00390625 h0=0.02000427246 dh=6.10352e-05 gam=15.8
+FAIL 2D patch (newton0)
